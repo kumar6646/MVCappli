@@ -1,0 +1,65 @@
+﻿@model MVCappli.Models.ContactModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>ContactModelData</title>
+</head>
+<body>
+    <div>
+        @*<ul>
+            <li>
+                <strong>Name:</strong>@Model.Name
+                <strong>Email</strong>@Model.Email
+                <strong>Subject:</strong>@Model.Subject
+                <strong>Message</strong>@Model.Message
+                <strong>Subscribe:</strong>@Model.Subscribe
+            </li>
+        </ul>*@
+        @using (Html.BeginForm())
+        {
+            @Html.LabelFor(m => m.Name)
+            @Html.TextBoxFor(m => m.Name)
+            @Html.LabelFor(m => m.Email)
+            @Html.TextBoxFor(m => m.Email)
+            @Html.LabelFor(m => m.Subject)
+            @Html.TextBoxFor(m => m.Subject)
+            @Html.LabelFor(m => m.Message)
+            @Html.TextBoxFor(m => m.Message)
+            @Html.LabelFor(m => m.Subscribe)
+            @Html.TextBoxFor(m => m.Subscribe)
+            <button type="submit">Send</button>
+        }
+
+        @*@using (Html.BeginForm("Submit", "Home", FormMethod.Post))
+        {
+            <div>
+                @Html.Label("Name")
+                @Html.TextBox("Name", "", new { @class = "form-control", placeholder = "Enter your name" })
+            </div>
+            <div>
+                @Html.Label("Mail")
+                @Html.TextBox("Email", "", new { @class = "form-control", placeholder = "Enter your Mail" })
+            </div>
+            <div>
+                @Html.Label("Subject")
+                @Html.TextBox("Subject", "", new { @class = "form-control", placeholder = "Enter your Subject" })
+            </div>
+            <div>
+                @Html.Label("Message")
+                @Html.TextBox("Message", "", new { @class = "form-control", placeholder = "Enter your Message" })
+            </div>
+            <div>
+                @Html.CheckBox("Subscribe")
+            <label for="Subscribe">Subscribe to Newsletter</label>
+            </div>
+            <input type="submit" value="Submit" class="btn btn-primary" />*@
+        }
+    </div>
+</body>
+</html>

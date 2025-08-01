@@ -1,0 +1,36 @@
+﻿@model MVCappli.Models.LoginModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Login</title>
+</head>
+<body>
+    <div>
+        @using (Html.BeginForm("Login", "Account", FormMethod.Post))
+        {
+            <div>
+                @Html.LabelFor(m => m.Username)
+                @Html.TextBoxFor(m => m.Username)
+            </div>
+            <div>
+                @Html.LabelFor(m => m.Password)
+                @Html.TextBoxFor(m => m.Password)
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Login
+            </button>
+        }
+        @if(ViewBag.Message!=null)
+            {
+                <p style="color:green">@ViewBag.Message</p>
+            }
+    </div>
+</body>
+</html>
